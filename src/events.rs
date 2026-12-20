@@ -41,6 +41,10 @@ pub enum Event {
         workspace_id: i64,
         new_name: String,
     },
+    ChangeWorkspaceId {
+        old_workspace_id: i64,
+        new_workspace_id: i64,
+    },
     ActiveSpecial {
         workspace_id: Option<i64>,
         workspace_name: Option<String>,
@@ -109,6 +113,9 @@ pub enum Event {
         enabled: bool,
     },
     ConfigReloaded,
+    Custom {
+        payload: String,
+    },
     Pin {
         window_address: WindowAddress,
         is_pinned: bool,
