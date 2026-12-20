@@ -1,0 +1,227 @@
+createworkspace>>2
+createworkspacev2>>2,2
+monitoradded>>CAPTURE-A
+monitoraddedv2>>1,CAPTURE-A,
+createworkspace>>3
+createworkspacev2>>3,3
+monitoradded>>CAPTURE-B
+monitoraddedv2>>2,CAPTURE-B,
+focusedmon>>CAPTURE-A,2
+focusedmonv2>>CAPTURE-A,2
+createworkspace>>901
+createworkspacev2>>901,901
+workspace>>901
+workspacev2>>901,901
+destroyworkspace>>2
+destroyworkspacev2>>2,2
+renameworkspace>>901,capture, α >> title
+changeworkspaceid>>901,902
+createworkspace>>2
+createworkspacev2>>2,2
+focusedmon>>CAPTURE-B,3
+focusedmonv2>>CAPTURE-B,3
+destroyworkspace>>3
+destroyworkspacev2>>3,3
+moveworkspace>>902,CAPTURE-B
+moveworkspacev2>>902,capture, α >> title,CAPTURE-B
+createworkspace>>special:capture
+createworkspacev2>>special:capture,special:capture
+activespecial>>special:capture,CAPTURE-B
+activespecialv2>>special:capture,special:capture,CAPTURE-B
+activespecial>>,CAPTURE-B
+activespecialv2>>,,CAPTURE-B
+destroyworkspace>>special:capture
+destroyworkspacev2>>special:capture,special:capture
+createworkspace>>capture
+createworkspacev2>>capture,capture
+workspace>>capture
+workspacev2>>capture,capture
+destroyworkspace>>902
+destroyworkspacev2>>902,capture, α >> title
+focusedmon>>WAYLAND-1,1
+focusedmonv2>>WAYLAND-1,1
+custom>>hyprlog,capture,α >> payload
+lockgroups>>1
+lockgroups>>0
+submap>>
+moveworkspace>>1,CAPTURE-A
+moveworkspacev2>>1,1,CAPTURE-A
+focusedmon>>CAPTURE-A,2
+focusedmonv2>>CAPTURE-A,2
+destroyworkspace>>1
+destroyworkspacev2>>1,1
+monitorremoved>>WAYLAND-1
+monitorremovedv2>>0,WAYLAND-1,
+submap>>capture
+submap>>
+createworkspace>>905
+createworkspacev2>>905,905
+workspace>>905
+workspacev2>>905,905
+destroyworkspace>>2
+destroyworkspacev2>>2,2
+createworkspace>>910
+createworkspacev2>>910,910
+workspace>>910
+workspacev2>>910,910
+destroyworkspace>>905
+destroyworkspacev2>>905,905
+windowtitle>>5f0843658e00
+windowtitlev2>>5f0843658e00,Real fixture, α >> original
+openwindow>>5f0843658e00,910,hyprlog-capture-a,Real fixture, α >> original
+activewindow>>hyprlog-capture-a,Real fixture, α >> original
+activewindowv2>>5f0843658e00
+fullscreen>>1
+fullscreen>>0
+changefloatingmode>>5f0843658e00,1
+pin>>5f0843658e00,1
+pin>>5f0843658e00,0
+changefloatingmode>>5f0843658e00,0
+windowtitle>>5f0843658e00
+windowtitlev2>>5f0843658e00,Changed, α >> title second line
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f0843658e00
+createworkspace>>911
+createworkspacev2>>911,911
+movewindow>>5f0843658e00,911
+movewindowv2>>5f0843658e00,911,911
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f0843658e00
+workspace>>911
+workspacev2>>911,911
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f0843658e00
+togglegroup>>1,5f0843658e00
+windowtitle>>5f08436f6af0
+windowtitlev2>>5f08436f6af0,Second real fixture
+openwindow>>5f08436f6af0,911,hyprlog-capture-b,Second real fixture
+activewindow>>,
+activewindowv2>>
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436f6af0
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436f6af0
+moveoutofgroup>>5f08436f6af0
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436f6af0
+moveintogroup>>5f08436f6af0
+togglegroup>>0,5f0843658e00
+bell>>5f0843658e00
+bell>>
+urgent>>5f0843658e00
+minimized>>5f0843658e00,1
+minimized>>5f0843658e00,0
+openlayer>>hyprlog-capture, α
+closelayer>>hyprlog-capture, α
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436f6af0
+screencast>>1,monitor
+screencastv2>>1,monitor,CAPTURE-A
+activelayout>>hl-virtual-keyboard-python3.14,English (US)
+screencast>>0,monitor
+screencastv2>>0,monitor,CAPTURE-A
+closewindow>>5f0843658e00
+closewindow>>5f08436f6af0
+activewindow>>,
+activewindowv2>>
+destroyworkspace>>910
+destroyworkspacev2>>910,910
+createworkspace>>1
+createworkspacev2>>1,1
+monitoradded>>WAYLAND-1
+monitoraddedv2>>0,WAYLAND-1,
+configreloaded>>
+createworkspace>>910
+createworkspacev2>>910,910
+workspace>>910
+workspacev2>>910,910
+destroyworkspace>>911
+destroyworkspacev2>>911,911
+windowtitle>>5f08436454f0
+windowtitlev2>>5f08436454f0,Real fixture, α >> original
+openwindow>>5f08436454f0,910,hyprlog-capture-a,Real fixture, α >> original
+activewindow>>hyprlog-capture-a,Real fixture, α >> original
+activewindowv2>>5f08436454f0
+fullscreen>>1
+fullscreen>>0
+changefloatingmode>>5f08436454f0,1
+pin>>5f08436454f0,1
+pin>>5f08436454f0,0
+changefloatingmode>>5f08436454f0,0
+windowtitle>>5f08436454f0
+windowtitlev2>>5f08436454f0,Changed, α >> title second line
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f08436454f0
+createworkspace>>911
+createworkspacev2>>911,911
+movewindow>>5f08436454f0,911
+movewindowv2>>5f08436454f0,911,911
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f08436454f0
+focusedmon>>WAYLAND-1,1
+focusedmonv2>>WAYLAND-1,1
+workspace>>911
+workspacev2>>911,911
+focusedmon>>CAPTURE-A,911
+focusedmonv2>>CAPTURE-A,911
+activewindow>>hyprlog-capture-a,Changed, α >> title second line
+activewindowv2>>5f08436454f0
+togglegroup>>1,5f08436454f0
+windowtitle>>5f08436e2c70
+windowtitlev2>>5f08436e2c70,Second real fixture
+openwindow>>5f08436e2c70,911,hyprlog-capture-b,Second real fixture
+activewindow>>,
+activewindowv2>>
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436e2c70
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436e2c70
+moveoutofgroup>>5f08436e2c70
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436e2c70
+moveintogroup>>5f08436e2c70
+togglegroup>>0,5f08436454f0
+bell>>5f08436454f0
+bell>>
+urgent>>5f08436454f0
+minimized>>5f08436454f0,1
+minimized>>5f08436454f0,0
+openlayer>>hyprlog-capture, α
+closelayer>>hyprlog-capture, α
+activewindow>>hyprlog-capture-b,Second real fixture
+activewindowv2>>5f08436e2c70
+screencast>>1,monitor
+screencastv2>>1,monitor,CAPTURE-A
+activelayout>>hl-virtual-keyboard-python3.14,English (US)
+destroyworkspace>>910
+destroyworkspacev2>>910,910
+activelayout>>hl-virtual-keyboard-python3.14,English (US)
+windowtitle>>5f08436454f0
+windowtitlev2>>5f08436454f0,
+windowtitle>>5f08436454f0
+windowtitlev2>>5f08436454f0,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+closewindow>>5f08436e2c70
+activewindow>>hyprlog-capture-a,xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+activewindowv2>>5f08436454f0
+closewindow>>5f08436454f0
+activewindow>>,
+activewindowv2>>
+screencast>>0,monitor
+screencastv2>>0,monitor,CAPTURE-A
+windowtitle>>5f08436454f0
+windowtitlev2>>5f08436454f0,Disposable fixture target
+openwindow>>5f08436454f0,911,hyprlog-disposable-kill-target,Disposable fixture target
+activewindow>>hyprlog-disposable-kill-target,Disposable fixture target
+activewindowv2>>5f08436454f0
+activewindow>>hyprlog-disposable-kill-target,Disposable fixture target
+activewindowv2>>5f08436454f0
+kill>>5f08436454f0
+closewindow>>5f08436454f0
+activewindow>>,
+activewindowv2>>
+destroyworkspace>>1
+destroyworkspacev2>>1,1
+destroyworkspace>>911
+destroyworkspacev2>>911,911
+destroyworkspace>>capture
+destroyworkspacev2>>capture,capture

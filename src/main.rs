@@ -42,6 +42,8 @@ fn main() -> std::io::Result<()> {
 
 fn handle_event_stream(mut event_stream: UnixStream) {
     let reader = BufReader::new(&event_stream);
+    // when no new lines, reader.lines() blocks until more data arrives
+    // loop continues as long as stream is open
     for line in reader.lines() {
         if let Some(line) = match line {
             Ok(line) => Some(line),
