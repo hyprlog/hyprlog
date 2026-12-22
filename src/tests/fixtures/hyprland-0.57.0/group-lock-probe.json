@@ -1,0 +1,44 @@
+{
+  "captured_on": "2026-12-20",
+  "hyprland_commit": "898b2c5bcff5335e96e1de16c539587e5c08eb82",
+  "capture_method": "Unmodified socket2 bytes from a separate disposable nested compositor using a minimal Lua config. All commands targeted only that instance; it was stopped afterward.",
+  "file": "group-lock-probe.log",
+  "commands": [
+    {
+      "command": "/dispatch hl.dsp.ignoregrouplock(\"1\")",
+      "response": "error: [string \"return hl.dispatch(hl.dsp.ignoregrouplock(\"1\"...\"]:1: attempt to call a nil value (field 'ignoregrouplock')",
+      "events": []
+    },
+    {
+      "command": "/dispatch hl.dsp.ignoregrouplock(\"0\")",
+      "response": "error: [string \"return hl.dispatch(hl.dsp.ignoregrouplock(\"0\"...\"]:1: attempt to call a nil value (field 'ignoregrouplock')",
+      "events": []
+    },
+    {
+      "command": "/eval hl.config({binds = {ignore_group_lock = true}})",
+      "response": "ok",
+      "events": []
+    },
+    {
+      "command": "/eval hl.config({binds = {ignore_group_lock = false}})",
+      "response": "ok",
+      "events": []
+    },
+    {
+      "command": "/dispatch hl.dsp.group.lock({all = true, action = \"on\"})",
+      "response": "ok",
+      "events": ["lockgroups>>1"]
+    },
+    {
+      "command": "/dispatch hl.dsp.group.lock({all = true, action = \"off\"})",
+      "response": "ok",
+      "events": ["lockgroups>>0"]
+    },
+    {
+      "command": "/dispatch hl.dsp.event(\"hyprlog-group-probe,finished\")",
+      "response": "ok",
+      "events": ["custom>>hyprlog-group-probe,finished"]
+    }
+  ],
+  "stopped": true
+}

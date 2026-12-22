@@ -82,7 +82,9 @@ Important for the next parsing step:
 - Workspace addresses are **strings**, not always integer IDs. For example,
   `createworkspacev2>>capture,capture` and
   `activespecialv2>>special:capture,special:capture,CAPTURE-B`.
-  The existing `i64` workspace fields cannot represent every current event.
+  `Event` now preserves these addresses as strings, including on rename.
+  `ChangeWorkspaceId` alone retains integer IDs: its emitter only changes
+  numbered workspaces.
 - `>>` is a separator only at its **first** occurrence. Payloads can contain it.
 - Commas are not escaped. A global `split(',')` cannot preserve free-text fields.
   `openwindow` needs its first three commas; `windowtitlev2` its first comma;
@@ -93,3 +95,34 @@ Important for the next parsing step:
 - Screencast owner is the literal string `monitor` here, not a numeric enum.
 - This is real-event input for future tests, not an implemented parser or
   exhaustive malformed-input test suite.
+
+## Parser tests
+
+`src/tests/parsing.rs` inlines captured inputs and explicit expected `Event`
+values. It covers every distinct nonlegacy line, including the 512-byte title;
+duplicate occurrences do not need duplicate assertions. Each supported event
+type has its own test. The existing legacy-ignore test now uses real inputs for
+all 12 legacy names rather than placeholder payloads. Line-number comments refer
+to the original `events.log`; tests do not load either fixture file at runtime.
+
+The parser remains a stub, so successful-parse tests are intentionally red.
+
+## Follow-up group-lock probe (2026-12-20)
+
+Started a fresh disposable nested instance of the same installed revision and
+connected directly to its socket2 before sending commands. The complete
+additional raw capture is [`group-lock-probe.log`](group-lock-probe.log);
+[`group-lock-probe.json`](group-lock-probe.json) records commands, replies, and
+events received after each command. The original capture and index are unchanged.
+
+Both `hl.config({binds = {ignore_group_lock = ...}})` settings returned `ok` but
+emitted no events. `hl.dsp.ignoregrouplock` is absent (Lua reports a nil field).
+As positive controls on the same connection, global group locking/unlocking
+emitted `lockgroups>>1` / `lockgroups>>0`, followed by a custom marker event.
+The instance was stopped after capture; the user's compositor was not targeted.
+
+This agrees with the pinned source: `ConfigValues.cpp:652` defines
+`binds:ignore_group_lock`, but there is no `ignoregrouplock` emitter.
+`ConfigActions.cpp:1388–1394` emits `lockgroups` from `lockAllGroups`.
+Consequently, `IgnoreGroupLock` remains in the enum but has no real-input test.
+No `ignoregrouplock` example has been synthesized or relabeled from `lockgroups`.
