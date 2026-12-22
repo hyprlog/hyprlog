@@ -1,12 +1,14 @@
+// Workspace IDs are wire addresses: numbered ("901"), named ("capture"), or
+// special ("special:capture"). Preserve them rather than coercing them to i64.
 #[derive(Debug, PartialEq)]
 pub enum Event {
     Workspace {
-        workspace_id: i64,
+        workspace_id: String,
         workspace_name: String,
     },
     FocusedMon {
         monitor_name: String,
-        workspace_id: i64,
+        workspace_id: String,
     },
     ActiveWindow {
         window_address: Option<WindowAddress>,
@@ -25,28 +27,29 @@ pub enum Event {
         monitor_description: String,
     },
     CreateWorkspace {
-        workspace_id: i64,
+        workspace_id: String,
         workspace_name: String,
     },
     DestroyWorkspace {
-        workspace_id: i64,
+        workspace_id: String,
         workspace_name: String,
     },
     MoveWorkspace {
-        workspace_id: i64,
+        workspace_id: String,
         workspace_name: String,
         monitor_name: String,
     },
     RenameWorkspace {
-        workspace_id: i64,
+        workspace_id: String,
         new_name: String,
     },
     ChangeWorkspaceId {
+        // This event specifically changes one numbered workspace ID to another.
         old_workspace_id: i64,
         new_workspace_id: i64,
     },
     ActiveSpecial {
-        workspace_id: Option<i64>,
+        workspace_id: Option<String>,
         workspace_name: Option<String>,
         monitor_name: String,
     },
@@ -68,7 +71,7 @@ pub enum Event {
     },
     MoveWindow {
         window_address: String,
-        workspace_id: i64,
+        workspace_id: String,
         workspace_name: String,
     },
     OpenLayer {
@@ -130,8 +133,8 @@ pub enum Event {
 }
 
 #[derive(Debug, PartialEq)]
-struct WindowAddress {
-    address: String,
+pub(crate) struct WindowAddress {
+    pub(crate) address: String,
 }
 
 struct Window {
