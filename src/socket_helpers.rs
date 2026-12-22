@@ -2,7 +2,9 @@
 // this happened to me when testing from a stale tmux server
 // warning: written by gpt-5.6 sol
 
-fn instance_is_active(runtime_dir: &str, signature: &str) -> bool {
+use std::path::Path;
+
+pub(crate) fn instance_is_active(runtime_dir: &str, signature: &str) -> bool {
     let lock = Path::new(runtime_dir)
         .join("hypr")
         .join(signature)
@@ -16,7 +18,7 @@ fn instance_is_active(runtime_dir: &str, signature: &str) -> bool {
 
     pid.parse::<u32>().is_ok() && Path::new("/proc").join(pid).exists()
 }
-fn search_for_current_hyprland_instance_signature(
+pub(crate) fn search_for_current_hyprland_instance_signature(
     xdg_runtime_dir: &String,
     wayland_display: Option<&str>,
 ) -> String {
