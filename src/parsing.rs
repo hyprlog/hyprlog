@@ -48,7 +48,6 @@ pub fn parse_event(event: String) -> Option<Event> {
         eprintln!("Malformed event string: {event}");
     }
 
-    println!("{:?}", parsed);
     parsed
 }
 

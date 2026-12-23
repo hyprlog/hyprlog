@@ -52,7 +52,9 @@ fn handle_event_stream(mut event_stream: UnixStream) {
                 None
             }
         } {
-            let event = parse_event(line);
+            if let Some(event) = parse_event(line) {
+                println!("{:?}", event);
+            }
         }
     }
 }
