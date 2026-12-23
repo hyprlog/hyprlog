@@ -21,5 +21,6 @@ pub(crate) fn get_event_socket_path() -> Result<String, String> {
         "{}/hypr/{}/.socket2.sock",
         xdg_runtime_dir, hyprland_instance_signature
     );
+
     return Ok(event_socket_path);
 }

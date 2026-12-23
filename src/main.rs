@@ -8,6 +8,7 @@ mod socket_helpers;
 #[path = "tests/parsing.rs"]
 mod parsing_tests;
 
+use socket1::get_command_socket_path;
 use socket2::get_event_socket_path;
 use std::io::{BufRead, BufReader, Read};
 use std::os::unix::net::{UnixListener, UnixStream};
@@ -25,11 +26,19 @@ fn main() -> std::io::Result<()> {
         }
     };
 
+    let command_socket_path = match get_command_socket_path() {
+        Ok(path) => path,
+        Err(err) => {
+            eprintln!("{}", err);
+            std::process::exit(1);
+        }
+    };
+
     // connect to hyprland event socket, start listening for events
     match UnixStream::connect(event_socket_path) {
         Ok(mut stream) => {
             /* connection succeeded */
-            handle_event_stream(stream);
+            handle_event_stream(stream, command_socket_path);
         }
         Err(err) => {
             /* connection failed */
@@ -40,7 +49,7 @@ fn main() -> std::io::Result<()> {
     Ok(())
 }
 
-fn handle_event_stream(mut event_stream: UnixStream) {
+fn handle_event_stream(mut event_stream: UnixStream, command_socket_path: String) {
     let reader = BufReader::new(&event_stream);
     // when no new lines, reader.lines() blocks until more data arrives
     // loop continues as long as stream is open
